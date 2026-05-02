@@ -21,7 +21,7 @@ function MainMenu() {
             <ItemContent>
               <ItemTitle>HR / İşəgötürən Modulu</ItemTitle>
               <ItemDescription>
-                A simple item with title and description.
+                HR sənədlərinin sürətli və avtomatlaşdırılmış tərtibi
               </ItemDescription>
             </ItemContent>
             <ItemActions>
